@@ -1,3 +1,4 @@
+import SplashScreen from "@/components/SplashScreen";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import TrustBar from "@/components/TrustBar";
@@ -51,6 +52,7 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <SplashScreen />
       <Header />
       <main className="pb-14 sm:pb-0">
         <Hero />

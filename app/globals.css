@@ -111,3 +111,39 @@
 .reveal {
   animation: fadeup 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+
+/* Opening splash animation */
+@keyframes splash-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes splash-out {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.12); }
+}
+@keyframes splash-pop {
+  0% { opacity: 0; transform: scale(0.9); }
+  70% { opacity: 1; transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes splash-draw {
+  from { stroke-dashoffset: 591; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes splash-blink {
+  0% { opacity: 1; }
+  15% { opacity: 0.15; }
+  30% { opacity: 1; }
+  45% { opacity: 0.15; }
+  60% { opacity: 1; }
+  75% { opacity: 0.15; }
+  100% { opacity: 1; }
+}
+@keyframes splash-fadein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes splash-overlay-out {
+  from { opacity: 1; }
+  to { opacity: 0; visibility: hidden; }
+}
