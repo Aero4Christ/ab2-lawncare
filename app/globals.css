@@ -1,26 +1,90 @@
 @import "tailwindcss";
 
+@theme {
+  /* Brand greens */
+  --color-forest: #143618;      /* logo deep green — darkest */
+  --color-deep: #1b4332;        /* deep forest */
+  --color-creation: #2e7d32;    /* primary brand green */
+  --color-fresh: #66bb6a;       /* fresh growth green */
+  --color-mint: #e7f1e8;        /* soft tint */
+
+  /* Accent + neutrals */
+  --color-gold: #c19929;        /* logo gold */
+  --color-gold-soft: #d9b85a;
+  --color-stone: #4a4a4a;
+  --color-cream: #f8f9f7;       /* warm white */
+  --color-ink: #0f1c11;         /* near-black green */
+
+  --font-display: var(--font-montserrat);
+  --font-body: var(--font-inter);
+
+  --shadow-card: 0 18px 50px -20px rgb(15 28 17 / 0.35);
+  --shadow-soft: 0 10px 30px -12px rgb(15 28 17 / 0.25);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f9f7;
+  --foreground: #1b241c;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: #fff;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    letter-spacing: -0.01em;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility eyebrow {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+/* Subtle topographic / texture helpers */
+.bg-grain {
+  background-image: radial-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Hide scrollbar for carousels */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes fadeup {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  animation: fadeup 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
