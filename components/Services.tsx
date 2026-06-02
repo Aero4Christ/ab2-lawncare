@@ -35,7 +35,7 @@ export default function Services() {
               <br className="hidden sm:block" /> every outdoor space
             </>
           }
-          intro="From a weekly mow to a full landscape renovation, the Basilio brothers handle it with the same attention to detail — and the same promise to leave your property better than we found it."
+          intro="From a weekly mow to a full landscape renovation, the Basilio brothers handle it with the same attention to detail, and the same promise to leave your property better than we found it."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -47,7 +47,7 @@ export default function Services() {
         <p className="mt-10 text-center text-sm text-stone">
           Need something not listed?{" "}
           <a href="#contact" className="font-bold text-creation underline-offset-4 hover:underline">
-            Just ask — we do a little of everything.
+            Just ask, we do a little of everything.
           </a>
         </p>
       </div>

@@ -30,7 +30,7 @@ export default function Hero() {
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/75">
             Professional lawn care and landscaping built on faith, hard work, and
-            a standard we&apos;d be proud to put our name on — because we do.
+            a standard we&apos;d be proud to put our name on, because we do.
             Dependable service for homes, businesses, and churches across
             North Texas.
           </p>

@@ -16,8 +16,8 @@ export default function Contact() {
             </h2>
             <p className="mt-4 max-w-md text-stone">
               Tell us what you need and we&apos;ll get you a free, no-pressure
-              estimate. Prefer to talk? Call or text the brothers directly —
-              they answer.
+              estimate. Prefer to talk? Call or text the brothers directly.
+              They answer.
             </p>
 
             <div className="mt-8 space-y-3">

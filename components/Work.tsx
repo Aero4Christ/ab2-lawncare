@@ -11,7 +11,7 @@ export default function Work() {
         <SectionHeading
           eyebrow="Real Results"
           title="See the difference for yourself"
-          intro="No stock photos — every one of these is a real Wichita Falls property the brothers transformed. Drag the slider to watch the before become the after."
+          intro="No stock photos. Every one of these is a real Wichita Falls property the brothers transformed. Drag the slider to watch the before become the after."
         />
 
         {/* Interactive sliders */}

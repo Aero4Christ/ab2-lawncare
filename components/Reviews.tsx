@@ -61,7 +61,7 @@ export default function Reviews() {
             align="left"
             eyebrow="Neighbors Trust Us"
             title="Rated 5.0 across the board"
-            intro="Don't take our word for it — here's what Wichita Falls homeowners say after the brothers show up."
+            intro="Don't take our word for it. Here's what Wichita Falls homeowners say after the brothers show up."
           />
           <div className="flex items-center gap-3">
             <div className="rounded-2xl bg-white px-5 py-3 text-center shadow-soft ring-1 ring-deep/8">

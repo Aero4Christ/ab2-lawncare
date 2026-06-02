@@ -172,7 +172,7 @@ export const reviews: Review[] = [
   {
     name: "Shawn Groves",
     when: "4 weeks ago",
-    text: "Great lawn care service! Dependable, Professional. The best out there — just give them a call and see for yourself!!",
+    text: "Great lawn care service! Dependable, Professional. The best out there, just give them a call and see for yourself!!",
   },
   {
     name: "Maira Guerrero",

@@ -44,7 +44,7 @@ export default function BeforeAfter({
         {/* After (base) */}
         <Image
           src={after}
-          alt={`${label} — after`}
+          alt={`${label}: after`}
           fill
           sizes="(max-width: 768px) 90vw, 40vw"
           className="object-cover"
@@ -61,7 +61,7 @@ export default function BeforeAfter({
         >
           <Image
             src={before}
-            alt={`${label} — before`}
+            alt={`${label}: before`}
             fill
             sizes="(max-width: 768px) 90vw, 40vw"
             className="object-cover"

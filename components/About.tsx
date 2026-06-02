@@ -53,17 +53,17 @@ export default function About() {
             <p>
               AB² was founded by twin brothers{" "}
               <span className="font-semibold text-cream">Anthony Basilio</span> and{" "}
-              <span className="font-semibold text-cream">Andrei Basilio</span> — and the
+              <span className="font-semibold text-cream">Andrei Basilio</span>, and the
               name comes straight from who they are. Both brothers share the same
               initials, <span className="text-gold-soft">A.B.</span> and{" "}
               <span className="text-gold-soft">A.B.</span>, so the company became
-              AB² — AB Squared.
+              AB², or AB Squared.
             </p>
             <p>
               What started as two brothers working side by side has grown into a
               professional lawn care and landscaping company serving homeowners,
               businesses, and churches across North Texas. Their Christian faith
-              shapes everything — from the way they communicate to the quality of
+              shapes everything, from the way they communicate to the quality of
               work delivered on every single property.
             </p>
             <p className="font-display text-lg font-semibold text-gold-soft">

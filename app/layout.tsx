@@ -16,7 +16,7 @@ const inter = Inter({
 });
 
 const SITE_DESCRIPTION =
-  "AB² Lawncare & Landscape — professional, faith-driven lawn care and landscaping in Wichita Falls, TX. Family-owned by twin brothers Anthony & Andrei Basilio. Free estimates.";
+  "AB² Lawncare & Landscape. Professional, faith-driven lawn care and landscaping in Wichita Falls, TX. Family-owned by twin brothers Anthony & Andrei Basilio. Free estimates.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ab2lawncare.com"),
