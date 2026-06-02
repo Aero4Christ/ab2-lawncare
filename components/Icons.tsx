@@ -1,23 +1,30 @@
 import { Leaf, Sprout, Wind } from "lucide-react";
 
-// The client's outline lawnmower, rendered via CSS mask so it inherits
-// currentColor and recolors on hover exactly like the line icons.
+// Push mower drawn in the same line style as the lucide icons (2px stroke,
+// round caps/joins, no fills) so the four service icons read as one set.
 function Mower({ className }: { className?: string }) {
   return (
-    <span
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
       aria-hidden
-      className={`${className ?? ""} inline-block bg-current`}
-      style={{
-        WebkitMaskImage: "url(/brand/mower.png)",
-        maskImage: "url(/brand/mower.png)",
-        WebkitMaskRepeat: "no-repeat",
-        maskRepeat: "no-repeat",
-        WebkitMaskPosition: "center",
-        maskPosition: "center",
-        WebkitMaskSize: "contain",
-        maskSize: "contain",
-      }}
-    />
+    >
+      {/* deck */}
+      <rect x="2.5" y="11" width="12" height="4" rx="1.2" />
+      {/* engine cover */}
+      <path d="M6 11V8.5h3V11" />
+      {/* handle + grip */}
+      <path d="M14.5 12.5 20.5 5" />
+      <path d="M18 5h3" />
+      {/* wheels */}
+      <circle cx="5.5" cy="17.5" r="1.8" />
+      <circle cx="11.5" cy="17.5" r="1.8" />
+    </svg>
   );
 }
 

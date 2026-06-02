@@ -7,10 +7,7 @@ function Card({ service }: { service: Service }) {
   return (
     <div className="group relative flex flex-col rounded-3xl border border-deep/8 bg-white p-7 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-creation/30 hover:shadow-card">
       <div className="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-mint text-creation transition-colors group-hover:bg-creation group-hover:text-cream">
-        <ServiceIcon
-          name={service.icon}
-          className={service.icon === "mower" ? "h-9 w-9" : "h-7 w-7"}
-        />
+        <ServiceIcon name={service.icon} className="h-7 w-7" />
       </div>
       <h3 className="text-xl font-bold text-deep">{service.title}</h3>
       <p className="mt-2 text-sm leading-relaxed text-stone">{service.blurb}</p>
