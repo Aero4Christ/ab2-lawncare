@@ -69,14 +69,19 @@ export default function Hero() {
         {/* Image stack */}
         <div className="reveal relative mx-auto w-full max-w-md lg:max-w-none">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] shadow-card ring-1 ring-white/10">
-            <Image
-              src="/work/rockbed-after.jpg"
-              alt="Freshly installed decorative rock bed along a fence line"
-              fill
-              priority
-              sizes="(max-width: 1024px) 90vw, 45vw"
-              className="object-cover"
-            />
+            <video
+              className="absolute inset-0 h-full w-full object-cover"
+              poster="/videos/edging2.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label="AB² crew trimming a lawn"
+            >
+              <source src="/videos/edging2.webm" type="video/webm" />
+              <source src="/videos/edging2.mp4" type="video/mp4" />
+            </video>
             <div className="absolute inset-0 bg-gradient-to-t from-forest/50 via-transparent to-transparent" />
           </div>
 
