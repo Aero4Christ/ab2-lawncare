@@ -6,7 +6,7 @@ function Mower({ className }: { className?: string }) {
   return (
     <span
       aria-hidden
-      className={`${className ?? ""} inline-block scale-125 bg-current`}
+      className={`${className ?? ""} inline-block bg-current`}
       style={{
         WebkitMaskImage: "url(/brand/mower.png)",
         maskImage: "url(/brand/mower.png)",
