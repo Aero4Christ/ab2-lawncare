@@ -12,8 +12,7 @@ export const business = {
   email: "anthonybasil0709@gmail.com",
   emailHref: "mailto:anthonybasil0709@gmail.com",
   owners: ["Anthony Basilio", "Andrei Basilio"],
-  facebook:
-    "https://www.facebook.com/search/top?q=AB%C2%B2%20Lawncare%20%26%20Landscape",
+  facebook: "https://www.facebook.com/profile.php?id=61583711470669",
   googleReviews:
     "https://www.google.com/search?si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOQIUGsVr2uZ9glbnzSRkypocHJJHK02a4Lw_s0eroruNfSFbn6v36cYOexKTRDIF-lLlXGQJ5ZZzv2J-chyIoAP3z7FEYS_QXTBYErvWuSjqznwhRg%3D%3D&q=AB%C2%B2+Lawncare+%26+Landscape+Reviews",
 } as const;
