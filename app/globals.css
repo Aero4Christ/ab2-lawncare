@@ -46,6 +46,29 @@
     font-family: var(--font-display), system-ui, sans-serif;
     letter-spacing: -0.01em;
   }
+  /* Offset anchored sections so the fixed header doesn't cover their tops */
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+  /* Visible keyboard focus across all interactive controls */
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
 }
 
 @utility eyebrow {

@@ -185,13 +185,6 @@ export const reviews: Review[] = [
   },
 ];
 
-export const stats = [
-  { value: "5.0", label: "Star rating" },
-  { value: "12+", label: "5-star reviews" },
-  { value: "5", label: "Towns served" },
-  { value: "2", label: "Brothers, one standard" },
-];
-
 export const serviceOptions = [
   "Weekly Mowing",
   "Landscaping / Beds",

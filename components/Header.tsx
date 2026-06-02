@@ -27,6 +27,12 @@ export default function Header() {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
   return (
@@ -94,6 +100,8 @@ export default function Header() {
                 scrolled ? "text-deep" : "text-cream"
               )}
               aria-label="Open menu"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
             >
               <Menu className="h-6 w-6" />
             </button>
@@ -104,7 +112,7 @@ export default function Header() {
       {/* Mobile drawer */}
       <div
         className={clsx(
-          "fixed inset-0 z-[60] lg:hidden",
+          "fixed inset-0 z-[60] overflow-hidden lg:hidden",
           open ? "pointer-events-auto" : "pointer-events-none"
         )}
       >
@@ -116,6 +124,10 @@ export default function Header() {
           onClick={() => setOpen(false)}
         />
         <div
+          id="mobile-menu"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site menu"
           className={clsx(
             "absolute right-0 top-0 flex h-full w-[82%] max-w-sm flex-col bg-forest text-cream transition-transform duration-300",
             open ? "translate-x-0" : "translate-x-full"

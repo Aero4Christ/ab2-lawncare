@@ -39,9 +39,9 @@ export default function Footer() {
 
           {/* Explore */}
           <div>
-            <h4 className="font-display text-sm font-bold uppercase tracking-wide text-cream/90">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wide text-cream/90">
               Explore
-            </h4>
+            </h3>
             <ul className="mt-4 space-y-2.5">
               {navLinks.map((l) => (
                 <li key={l.href}>
@@ -55,9 +55,9 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-display text-sm font-bold uppercase tracking-wide text-cream/90">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wide text-cream/90">
               Get In Touch
-            </h4>
+            </h3>
             <ul className="mt-4 space-y-3">
               <li>
                 <a href={business.phoneHref} className="flex items-center gap-2.5 text-sm text-cream/85 hover:text-gold-soft">

@@ -46,42 +46,46 @@ export default function EstimateForm() {
     >
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="sm:col-span-1">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">
+          <label htmlFor="ef-name" className="mb-1.5 block text-sm font-semibold text-deep">
             Name <span className="text-creation">*</span>
           </label>
-          <input required name="name" placeholder="Your name" className={field} />
+          <input id="ef-name" required name="name" autoComplete="name" placeholder="Your name" className={field} />
         </div>
         <div className="sm:col-span-1">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">
+          <label htmlFor="ef-phone" className="mb-1.5 block text-sm font-semibold text-deep">
             Phone <span className="text-creation">*</span>
           </label>
           <input
+            id="ef-phone"
             required
             name="phone"
             type="tel"
+            autoComplete="tel"
             placeholder="(940) 000-0000"
             className={field}
           />
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">Email</label>
-          <input name="email" type="email" placeholder="you@email.com" className={field} />
+          <label htmlFor="ef-email" className="mb-1.5 block text-sm font-semibold text-deep">Email</label>
+          <input id="ef-email" name="email" type="email" autoComplete="email" placeholder="you@email.com" className={field} />
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">
+          <label htmlFor="ef-address" className="mb-1.5 block text-sm font-semibold text-deep">
             Property address
           </label>
           <input
+            id="ef-address"
             name="address"
+            autoComplete="street-address"
             placeholder="Street, city"
             className={field}
           />
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">
+          <label htmlFor="ef-service" className="mb-1.5 block text-sm font-semibold text-deep">
             What do you need?
           </label>
-          <select name="service" className={field} defaultValue="">
+          <select id="ef-service" name="service" className={field} defaultValue="">
             <option value="" disabled>
               Select a service…
             </option>
@@ -93,10 +97,11 @@ export default function EstimateForm() {
           </select>
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-sm font-semibold text-deep">
+          <label htmlFor="ef-message" className="mb-1.5 block text-sm font-semibold text-deep">
             Details <span className="font-normal text-stone">(optional)</span>
           </label>
           <textarea
+            id="ef-message"
             name="message"
             rows={3}
             placeholder="Tell us a little about the job…"
