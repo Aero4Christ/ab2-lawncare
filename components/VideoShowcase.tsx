@@ -15,7 +15,7 @@ export default function VideoShowcase() {
           intro="Clean lines, sharp edges, and a finish you can see. A quick look at the AB² crew doing what they do best."
         />
 
-        <div className="mx-auto mt-14 grid max-w-4xl gap-6 sm:grid-cols-3">
+        <div className="mx-auto mt-14 grid max-w-xl gap-6 sm:grid-cols-2">
           {videos.map((v) => (
             <figure key={v.label} className="group">
               <div className="relative aspect-[9/16] overflow-hidden rounded-3xl bg-ink shadow-card ring-1 ring-white/10">

@@ -1,25 +1,23 @@
 import { Leaf, Sprout, Wind } from "lucide-react";
 
-// Custom mower glyph (lucide has none that fits well)
+// The client's outline lawnmower, rendered via CSS mask so it inherits
+// currentColor and recolors on hover exactly like the line icons.
 function Mower({ className }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
+    <span
       aria-hidden
-    >
-      <path d="M3 17h7l1.5-5H21" />
-      <path d="M21 12v5a2 2 0 0 1-2 2h-1" />
-      <circle cx="6" cy="19" r="2" />
-      <circle cx="17" cy="19" r="2" />
-      <path d="M3 13v4" />
-      <path d="M10 12V8m3 4V9m3 3V7" />
-    </svg>
+      className={`${className ?? ""} inline-block scale-125 bg-current`}
+      style={{
+        WebkitMaskImage: "url(/brand/mower.png)",
+        maskImage: "url(/brand/mower.png)",
+        WebkitMaskRepeat: "no-repeat",
+        maskRepeat: "no-repeat",
+        WebkitMaskPosition: "center",
+        maskPosition: "center",
+        WebkitMaskSize: "contain",
+        maskSize: "contain",
+      }}
+    />
   );
 }
 

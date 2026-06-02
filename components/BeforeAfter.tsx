@@ -16,8 +16,8 @@ export default function BeforeAfter({
   note?: string;
 }) {
   const [pos, setPos] = useState(50);
+  const [active, setActive] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const dragging = useRef(false);
 
   const update = useCallback((clientX: number) => {
     const el = ref.current;
@@ -32,14 +32,6 @@ export default function BeforeAfter({
       <div
         ref={ref}
         className="relative aspect-[3/4] w-full select-none overflow-hidden rounded-3xl shadow-card ring-1 ring-deep/10"
-        onPointerDown={(e) => {
-          dragging.current = true;
-          (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
-          update(e.clientX);
-        }}
-        onPointerMove={(e) => dragging.current && update(e.clientX)}
-        onPointerUp={() => (dragging.current = false)}
-        onPointerLeave={() => (dragging.current = false)}
       >
         {/* After (base) */}
         <Image
@@ -72,26 +64,41 @@ export default function BeforeAfter({
           </span>
         </div>
 
-        {/* Divider + handle */}
+        {/* Draggable rail (generous hit area). touch-action:none so that while
+            you hold the handle the page will not scroll; touching the image
+            anywhere else still scrolls normally. */}
         <div
-          className="absolute inset-y-0 z-10 w-0.5 bg-cream shadow-[0_0_0_1px_rgba(15,28,17,0.15)]"
-          style={{ left: `${pos}%` }}
-        >
-          <div className="absolute top-1/2 left-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-cream text-creation shadow-card ring-1 ring-deep/10 transition-transform group-hover:scale-105">
-            <MoveHorizontal className="h-5 w-5" strokeWidth={2.5} />
-          </div>
-        </div>
-
-        {/* Accessible range control */}
-        <input
-          type="range"
-          min={0}
-          max={100}
-          value={pos}
-          onChange={(e) => setPos(Number(e.target.value))}
+          role="slider"
           aria-label={`Reveal slider for ${label}`}
-          className="absolute inset-x-0 bottom-4 z-20 mx-auto w-[70%] cursor-pointer opacity-0"
-        />
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={Math.round(pos)}
+          tabIndex={0}
+          className="absolute inset-y-0 z-10 flex w-12 -translate-x-1/2 cursor-ew-resize touch-none items-center justify-center"
+          style={{ left: `${pos}%` }}
+          onPointerDown={(e) => {
+            (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+            setActive(true);
+          }}
+          onPointerMove={(e) => active && update(e.clientX)}
+          onPointerUp={() => setActive(false)}
+          onPointerCancel={() => setActive(false)}
+          onKeyDown={(e) => {
+            if (e.key === "ArrowLeft") setPos((p) => Math.max(0, p - 4));
+            if (e.key === "ArrowRight") setPos((p) => Math.min(100, p + 4));
+          }}
+        >
+          {/* visible line */}
+          <span className="pointer-events-none absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-cream shadow-[0_0_0_1px_rgba(15,28,17,0.15)]" />
+          {/* handle */}
+          <span
+            className={`pointer-events-none flex h-11 w-11 items-center justify-center rounded-full bg-cream text-creation shadow-card ring-1 ring-deep/10 transition-transform ${
+              active ? "scale-110" : "group-hover:scale-105"
+            }`}
+          >
+            <MoveHorizontal className="h-5 w-5" strokeWidth={2.5} />
+          </span>
+        </div>
       </div>
       <figcaption className="mt-4 px-1">
         <p className="font-display text-lg font-bold text-deep">{label}</p>

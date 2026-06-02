@@ -11,7 +11,7 @@
   /* Accent + neutrals */
   --color-gold: #c19929;        /* logo gold */
   --color-gold-soft: #d9b85a;
-  --color-stone: #4a4a4a;
+  --color-stone: #383b36;       /* darkened for stronger body-text contrast on light areas */
   --color-cream: #f8f9f7;       /* warm white */
   --color-ink: #0f1c11;         /* near-black green */
 

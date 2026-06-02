@@ -17,9 +17,9 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 pb-20 pt-32 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:pb-28 lg:pt-40">
         {/* Copy */}
         <div className="reveal">
-          <div className="inline-flex items-center gap-2 rounded-full border border-cream/15 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-wide text-cream/80">
+          <div className="inline-flex items-center gap-2 rounded-full border border-cream/20 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-wide text-cream">
             <BadgeCheck className="h-4 w-4 text-fresh" />
-            Wichita Falls, TX · Family &amp; Twin-Owned
+            Wichita Falls, TX · Fast &amp; Friendly Landscaping
           </div>
 
           <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-balance sm:text-5xl lg:text-6xl">
@@ -28,7 +28,7 @@ export default function Hero() {
             for <span className="text-gold-soft">God&apos;s Creation.</span>
           </h1>
 
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/75">
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream/90">
             Professional lawn care and landscaping built on faith, hard work, and
             a standard we&apos;d be proud to put our name on, because we do.
             Dependable service for homes, businesses, and churches across
@@ -55,12 +55,12 @@ export default function Hero() {
           <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
             <div className="flex items-center gap-2">
               <Stars size={18} />
-              <span className="text-sm font-semibold text-cream/85">
+              <span className="text-sm font-semibold text-cream">
                 5.0 on Google
               </span>
             </div>
             <span className="hidden h-4 w-px bg-cream/20 sm:block" />
-            <span className="text-sm font-medium text-cream/70">
+            <span className="text-sm font-medium text-cream/85">
               Free estimates on any yard service
             </span>
           </div>
@@ -93,7 +93,7 @@ export default function Hero() {
             </div>
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-creation">
-                Owner-operated
+                Family Owned &amp; Operated
               </p>
               <p className="text-sm font-bold text-deep">Anthony &amp; Andrei Basilio</p>
             </div>

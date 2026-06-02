@@ -7,7 +7,7 @@ const navLinks = [
   { href: "#services", label: "Services" },
   { href: "#work", label: "Our Work" },
   { href: "#reviews", label: "Reviews" },
-  { href: "#about", label: "The Twins" },
+  { href: "#about", label: "Our Story" },
   { href: "#contact", label: "Free Estimate" },
 ];
 
@@ -27,7 +27,7 @@ export default function Footer() {
                 className="h-12 w-auto"
               />
             </span>
-            <p className="mt-5 max-w-sm text-cream/70">
+            <p className="mt-5 max-w-sm text-cream/80">
               Faith-driven, family-owned lawn care and landscaping in{" "}
               {business.city}, {business.state}. Built by twin brothers Anthony
               and Andrei Basilio.
@@ -45,7 +45,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               {navLinks.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="text-sm text-cream/65 transition-colors hover:text-gold-soft">
+                  <a href={l.href} className="text-sm text-cream/80 transition-colors hover:text-gold-soft">
                     {l.label}
                   </a>
                 </li>
@@ -60,12 +60,12 @@ export default function Footer() {
             </h4>
             <ul className="mt-4 space-y-3">
               <li>
-                <a href={business.phoneHref} className="flex items-center gap-2.5 text-sm text-cream/75 hover:text-gold-soft">
+                <a href={business.phoneHref} className="flex items-center gap-2.5 text-sm text-cream/85 hover:text-gold-soft">
                   <Phone className="h-4 w-4 text-fresh" /> {business.phoneDisplay}
                 </a>
               </li>
               <li>
-                <a href={business.emailHref} className="flex items-center gap-2.5 break-all text-sm text-cream/75 hover:text-gold-soft">
+                <a href={business.emailHref} className="flex items-center gap-2.5 break-all text-sm text-cream/85 hover:text-gold-soft">
                   <Mail className="h-4 w-4 shrink-0 text-fresh" /> {business.email}
                 </a>
               </li>
@@ -74,7 +74,7 @@ export default function Footer() {
                   href={business.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 text-sm text-cream/75 hover:text-gold-soft"
+                  className="flex items-center gap-2.5 text-sm text-cream/85 hover:text-gold-soft"
                 >
                   <FacebookIcon className="h-4 w-4 text-fresh" /> Facebook
                 </a>
@@ -89,7 +89,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-center text-xs text-cream/50 sm:flex-row sm:text-left">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-center text-xs text-cream/80 sm:flex-row sm:text-left">
           <p>
             © {new Date().getFullYear()} {business.name}. All rights reserved.
           </p>

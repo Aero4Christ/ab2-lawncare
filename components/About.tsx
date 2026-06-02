@@ -24,7 +24,7 @@ export default function About() {
               <div className="relative aspect-[4/5]">
                 <Image
                   src="/owners/owners-formal.jpg"
-                  alt="The Basilio twin brothers"
+                  alt="The Basilio brothers"
                   fill
                   sizes="200px"
                   className="object-cover"
@@ -34,7 +34,7 @@ export default function About() {
             <div className="absolute -left-4 -top-4 rounded-2xl bg-gold px-5 py-4 text-center shadow-card sm:-left-6">
               <p className="font-display text-3xl font-extrabold leading-none text-ink">AB²</p>
               <p className="mt-1 text-[11px] font-bold uppercase tracking-wide text-ink/80">
-                Squared
+                Est. Wichita Falls
               </p>
             </div>
           </div>
@@ -49,7 +49,7 @@ export default function About() {
             One standard of excellence.
           </h2>
 
-          <div className="mt-6 space-y-4 text-cream/75">
+          <div className="mt-6 space-y-4 text-cream/90">
             <p>
               AB² was founded by twin brothers{" "}
               <span className="font-semibold text-cream">Anthony Basilio</span> and{" "}
@@ -57,7 +57,7 @@ export default function About() {
               name comes straight from who they are. Both brothers share the same
               initials, <span className="text-gold-soft">A.B.</span> and{" "}
               <span className="text-gold-soft">A.B.</span>, so the company became
-              AB², or AB Squared.
+              AB².
             </p>
             <p>
               What started as two brothers working side by side has grown into a
@@ -78,7 +78,7 @@ export default function About() {
                 className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3"
               >
                 <p className="font-display text-sm font-bold text-cream">{v.name}</p>
-                <p className="mt-0.5 text-xs leading-snug text-cream/55">{v.note}</p>
+                <p className="mt-0.5 text-xs leading-snug text-cream/75">{v.note}</p>
               </div>
             ))}
           </div>

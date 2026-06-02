@@ -58,7 +58,7 @@ export function SectionHeading({
         <p
           className={clsx(
             "mt-4 text-base leading-relaxed sm:text-lg",
-            dark ? "text-cream/70" : "text-stone"
+            dark ? "text-cream/85" : "text-stone"
           )}
         >
           {intro}

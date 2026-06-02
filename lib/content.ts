@@ -106,12 +106,6 @@ export const videos = [
     poster: "/videos/edging.jpg",
   },
   {
-    label: "Detail Trimming",
-    mp4: "/videos/edging2.mp4",
-    webm: "/videos/edging2.webm",
-    poster: "/videos/edging2.jpg",
-  },
-  {
     label: "The Finished Cut",
     mp4: "/videos/finished.mp4",
     webm: "/videos/finished.webm",
