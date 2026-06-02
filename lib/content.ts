@@ -30,7 +30,7 @@ export type Service = {
   title: string;
   blurb: string;
   items: string[];
-  icon: "mower" | "leaf" | "broom" | "sprout";
+  icon: "lawn" | "landscaping" | "cleanup" | "enhancement";
 };
 
 export const services: Service[] = [
@@ -39,28 +39,28 @@ export const services: Service[] = [
     blurb:
       "Crisp, consistent cuts that keep your property looking sharp all season long.",
     items: ["Weekly Mowing", "Edging", "Trimming", "Blowing"],
-    icon: "mower",
+    icon: "lawn",
   },
   {
     title: "Landscaping",
     blurb:
       "Thoughtful installs that transform tired yards into spaces you're proud of.",
     items: ["Landscape Installation", "Mulch", "Decorative Rock", "Flower Beds"],
-    icon: "leaf",
+    icon: "landscaping",
   },
   {
     title: "Property Cleanup",
     blurb:
       "Seasonal resets and storm recovery that clear the mess and restore the curb appeal.",
     items: ["Seasonal Cleanup", "Leaf Removal", "Storm Cleanup", "Overgrowth Clearing"],
-    icon: "broom",
+    icon: "cleanup",
   },
   {
     title: "Enhancements",
     blurb:
       "The finishing touches that take a yard from maintained to remarkable.",
     items: ["Sod Installation", "Shrub Trimming", "Landscape Renovation"],
-    icon: "sprout",
+    icon: "enhancement",
   },
 ];
 

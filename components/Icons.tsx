@@ -1,33 +1,3 @@
-import { Leaf, Sprout, Wind } from "lucide-react";
-
-// Push mower drawn in the same line style as the lucide icons (2px stroke,
-// round caps/joins, no fills) so the four service icons read as one set.
-function Mower({ className }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-      aria-hidden
-    >
-      {/* deck */}
-      <rect x="2.5" y="11" width="12" height="4" rx="1.2" />
-      {/* engine cover */}
-      <path d="M6 11V8.5h3V11" />
-      {/* handle + grip */}
-      <path d="M14.5 12.5 20.5 5" />
-      <path d="M18 5h3" />
-      {/* wheels */}
-      <circle cx="5.5" cy="17.5" r="1.8" />
-      <circle cx="11.5" cy="17.5" r="1.8" />
-    </svg>
-  );
-}
-
 export function FacebookIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden>
@@ -36,21 +6,38 @@ export function FacebookIcon({ className }: { className?: string }) {
   );
 }
 
+// The client's custom service illustrations, rendered via CSS mask so they
+// all share one brand color and recolor on hover, staying a consistent set.
+const ICONS = {
+  lawn: "/brand/icon-lawn.png",
+  landscaping: "/brand/icon-landscaping.png",
+  cleanup: "/brand/icon-cleanup.png",
+  enhancement: "/brand/icon-enhancement.png",
+} as const;
+
+export type ServiceIconName = keyof typeof ICONS;
+
 export function ServiceIcon({
   name,
   className,
 }: {
-  name: "mower" | "leaf" | "broom" | "sprout";
+  name: ServiceIconName;
   className?: string;
 }) {
-  switch (name) {
-    case "mower":
-      return <Mower className={className} />;
-    case "leaf":
-      return <Leaf className={className} strokeWidth={2} />;
-    case "broom":
-      return <Wind className={className} strokeWidth={2} />;
-    case "sprout":
-      return <Sprout className={className} strokeWidth={2} />;
-  }
+  return (
+    <span
+      aria-hidden
+      className={`${className ?? ""} inline-block bg-current`}
+      style={{
+        WebkitMaskImage: `url(${ICONS[name]})`,
+        maskImage: `url(${ICONS[name]})`,
+        WebkitMaskRepeat: "no-repeat",
+        maskRepeat: "no-repeat",
+        WebkitMaskPosition: "center",
+        maskPosition: "center",
+        WebkitMaskSize: "contain",
+        maskSize: "contain",
+      }}
+    />
+  );
 }
